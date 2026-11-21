@@ -636,12 +636,14 @@ DOMAIN-SUFFIX,clubhouseapi.com
 DOMAIN-SUFFIX,clyp.it
 DOMAIN-SUFFIX,cmcn.org
 DOMAIN-SUFFIX,cmegroup.com
+DOMAIN-SUFFIX,cmoney.tw
 DOMAIN-SUFFIX,cms.gov
 DOMAIN-SUFFIX,cmule.com
 DOMAIN-SUFFIX,cmx.im
 DOMAIN-SUFFIX,cn.com
 DOMAIN-SUFFIX,cnd.org
 DOMAIN-SUFFIX,cnpolitics.org
+DOMAIN-SUFFIX,cnyes.com
 DOMAIN-SUFFIX,co.ao
 DOMAIN-SUFFIX,cobinhood.com
 DOMAIN-SUFFIX,co.bw
@@ -929,6 +931,7 @@ DOMAIN-SUFFIX,dt18.com
 DOMAIN-SUFFIX,dtiblog.com
 DOMAIN-SUFFIX,dtic.mil
 DOMAIN-SUFFIX,dubox.com
+DOMAIN-SUFFIX,duck.ai
 DOMAIN-SUFFIX,duck.com
 DOMAIN-SUFFIX,duckduckgo.com
 DOMAIN-SUFFIX,duckmylife.com
@@ -1239,7 +1242,7 @@ DOMAIN-SUFFIX,gabocorp.com
 DOMAIN-SUFFIX,gagaoolala.com
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,galenwu.com
-DOMAIN-SUFFIX,game735.com
+DOMAIN-SUFFIX,gamma.app
 DOMAIN-SUFFIX,ganjing.com
 DOMAIN-SUFFIX,ganjingworld.com
 DOMAIN-SUFFIX,gaoming.net
@@ -1519,6 +1522,7 @@ DOMAIN-SUFFIX,greasyfork.org
 DOMAIN-SUFFIX,greatfire.org
 DOMAIN-SUFFIX,greatfirevpn.com
 DOMAIN-SUFFIX,greatfirewallofchina.org
+DOMAIN-SUFFIX,greenbean.media
 DOMAIN-SUFFIX,greenpeace.org
 DOMAIN-SUFFIX,greenvpn.net
 DOMAIN-SUFFIX,grindr.com
@@ -1602,12 +1606,15 @@ DOMAIN-SUFFIX,hiveon.net
 DOMAIN-SUFFIX,hk01.com
 DOMAIN-SUFFIX,hkbookcity.com
 DOMAIN-SUFFIX,hkchronicles.com
+DOMAIN-SUFFIX,hkcitycreation.com
 DOMAIN-SUFFIX,hkcnews.com
 DOMAIN-SUFFIX,hkcoc.com
+DOMAIN-SUFFIX,hkcourtnews.com
 DOMAIN-SUFFIX,hkdc.us
 DOMAIN-SUFFIX,hkej.com
 DOMAIN-SUFFIX,hket.com
 DOMAIN-SUFFIX,hkfaa.com
+DOMAIN-SUFFIX,hkfeature.com
 DOMAIN-SUFFIX,hkgalden.com
 DOMAIN-SUFFIX,hkgolden.com
 DOMAIN-SUFFIX,hkgpao.com
@@ -1964,6 +1971,7 @@ DOMAIN-SUFFIX,libgen.is
 DOMAIN-SUFFIX,library-access.sk
 DOMAIN-SUFFIX,libredd.it
 DOMAIN-SUFFIX,lifemiles.com
+DOMAIN-SUFFIX,lifesitenews.com
 DOMAIN-SUFFIX,lighti.me
 DOMAIN-SUFFIX,lightnovel.cn
 DOMAIN-SUFFIX,lightyearvpn.com
@@ -1971,6 +1979,7 @@ DOMAIN-SUFFIX,lih.kg
 DOMAIN-SUFFIX,lihkg.com
 DOMAIN-SUFFIX,like.com
 DOMAIN-SUFFIX,lilaoshibushinilaoshi.com
+DOMAIN-SUFFIX,limedia.tw
 DOMAIN-SUFFIX,line-apps.com
 DOMAIN-SUFFIX,line.me
 DOMAIN-SUFFIX,line-scdn.net
@@ -2057,6 +2066,7 @@ DOMAIN-SUFFIX,martau.com
 DOMAIN-SUFFIX,martinoei.com
 DOMAIN-SUFFIX,marxist.net
 DOMAIN-SUFFIX,marxists.org
+DOMAIN-SUFFIX,master-insight.com
 DOMAIN-SUFFIX,mas.to
 DOMAIN-SUFFIX,mastodon.cloud
 DOMAIN-SUFFIX,mastodon.host
@@ -2300,6 +2310,7 @@ DOMAIN-SUFFIX,newtalk.tw
 DOMAIN-SUFFIX,newthuhole.com
 DOMAIN-SUFFIX,newyorker.com
 DOMAIN-SUFFIX,nexon.com
+DOMAIN-SUFFIX,nextapple.com
 DOMAIN-SUFFIX,nexton-net.jp
 DOMAIN-SUFFIX,nflxext.com
 DOMAIN-SUFFIX,nflximg.com
@@ -2481,6 +2492,7 @@ DOMAIN-SUFFIX,parse.com
 DOMAIN-SUFFIX,parsevideo.com
 DOMAIN-SUFFIX,partnerstack.xyz
 DOMAIN-SUFFIX,passion.com
+DOMAIN-SUFFIX,passiontimes.hk
 DOMAIN-SUFFIX,paste.ee
 DOMAIN-SUFFIX,pastie.org
 DOMAIN-SUFFIX,pathtosharepoint.com
@@ -2658,6 +2670,7 @@ DOMAIN-SUFFIX,ptwxz.com
 DOMAIN-SUFFIX,puffinbrowser.com
 DOMAIN-SUFFIX,pugpig.com
 DOMAIN-SUFFIX,pullfolio.co
+DOMAIN-SUFFIX,pulsehknews.com
 DOMAIN-SUFFIX,pure18.com
 DOMAIN-SUFFIX,pureapk.com
 DOMAIN-SUFFIX,pureconcepts.net
@@ -2849,6 +2862,7 @@ DOMAIN-SUFFIX,shadowsocks.com
 DOMAIN-SUFFIX,shadowsocks.nu
 DOMAIN-SUFFIX,shadowsocks.org
 DOMAIN-SUFFIX,shahit.biz
+DOMAIN-SUFFIX,shanghainationalparty.com
 DOMAIN-SUFFIX,sharecool.org
 DOMAIN-SUFFIX,share-videos.se
 DOMAIN-SUFFIX,shattered.io
@@ -2944,6 +2958,7 @@ DOMAIN-SUFFIX,sos.org
 DOMAIN-SUFFIX,sosreader.com
 DOMAIN-SUFFIX,sotwe.com
 DOMAIN-SUFFIX,soulcaliburhentai.net
+DOMAIN-SUFFIX,soulogic.com
 DOMAIN-SUFFIX,soundcloud.com
 DOMAIN-SUFFIX,soundofhope.org
 DOMAIN-SUFFIX,soundon.fm
@@ -3062,6 +3077,7 @@ DOMAIN-SUFFIX,taisounds.com
 DOMAIN-SUFFIX,taiwanembassy.org
 DOMAIN-SUFFIX,taiwanhot.net
 DOMAIN-SUFFIX,taiwanjustice.net
+DOMAIN-SUFFIX,taiwantoday.tw
 DOMAIN-SUFFIX,talkatone.com
 DOMAIN-SUFFIX,talkboxapp.com
 DOMAIN-SUFFIX,talkcc.com
@@ -3121,6 +3137,7 @@ DOMAIN-SUFFIX,theblaze.com
 DOMAIN-SUFFIX,thebobs.com
 DOMAIN-SUFFIX,thebodyshop-usa.com
 DOMAIN-SUFFIX,thechinacollection.org
+DOMAIN-SUFFIX,thecollectivehk.com
 DOMAIN-SUFFIX,theconversation.com
 DOMAIN-SUFFIX,thediplomat.com
 DOMAIN-SUFFIX,thedw.us
@@ -3135,11 +3152,13 @@ DOMAIN-SUFFIX,theinitium.com
 DOMAIN-SUFFIX,theintercept.com
 DOMAIN-SUFFIX,themoviedb.org
 DOMAIN-SUFFIX,thenewslens.com
+DOMAIN-SUFFIX,theonlinecitizen.com
 DOMAIN-SUFFIX,thepiratebay.org
 DOMAIN-SUFFIX,theporndude.com
 DOMAIN-SUFFIX,theportalwiki.com
 DOMAIN-SUFFIX,theprint.in
 DOMAIN-SUFFIX,thestandnews.com
+DOMAIN-SUFFIX,thestar.com
 DOMAIN-SUFFIX,the-sun.com
 DOMAIN-SUFFIX,thetatoken.org
 DOMAIN-SUFFIX,thetibetpost.com
@@ -3147,6 +3166,7 @@ DOMAIN-SUFFIX,thetvdb.com
 DOMAIN-SUFFIX,theweek.com
 DOMAIN-SUFFIX,thewgo.org
 DOMAIN-SUFFIX,thewirechina.com
+DOMAIN-SUFFIX,thewitnesshk.com
 DOMAIN-SUFFIX,thinkchina.sg
 DOMAIN-SUFFIX,thinkgeek.com
 DOMAIN-SUFFIX,thinkingtaiwan.com
@@ -3645,6 +3665,7 @@ DOMAIN-SUFFIX,wn.com
 DOMAIN-SUFFIX,woeser.com
 DOMAIN-SUFFIX,wokar.org
 DOMAIN-SUFFIX,wolfax.com
+DOMAIN-SUFFIX,womany.net
 DOMAIN-SUFFIX,wombo.ai
 DOMAIN-SUFFIX,woolyss.com
 DOMAIN-SUFFIX,woopie.jp
