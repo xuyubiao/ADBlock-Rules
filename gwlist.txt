@@ -459,6 +459,7 @@ DOMAIN-SUFFIX,bunbunhk.com
 DOMAIN-SUFFIX,business-humanrights.org
 DOMAIN-SUFFIX,businessinsider.com
 DOMAIN-SUFFIX,business.page
+DOMAIN-SUFFIX,buygpt.pro
 DOMAIN-SUFFIX,buzzorange.com
 DOMAIN-SUFFIX,buzzsprout.com
 DOMAIN-SUFFIX,bvpn.com
@@ -655,6 +656,7 @@ DOMAIN-SUFFIX,codeshare.io
 DOMAIN-SUFFIX,codeskulptor.org
 DOMAIN-SUFFIX,cofacts.tw
 DOMAIN-SUFFIX,coffeemanga.to
+DOMAIN-SUFFIX,cohere.com
 DOMAIN-SUFFIX,co.id
 DOMAIN-SUFFIX,co.il
 DOMAIN-SUFFIX,co.in
