@@ -974,6 +974,7 @@ DOMAIN-SUFFIX,eff.org
 DOMAIN-SUFFIX,efksoft.com
 DOMAIN-SUFFIX,e-gold.com
 DOMAIN-SUFFIX,e-hentai.org
+DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,eic-av.com
 DOMAIN-SUFFIX,eireinikotaerukai.com
 DOMAIN-SUFFIX,eksisozluk.com
@@ -1815,6 +1816,7 @@ DOMAIN-SUFFIX,itch.io
 DOMAIN-SUFFIX,itemfix.com
 DOMAIN-SUFFIX,itiger.com
 DOMAIN-SUFFIX,itigerup.com
+DOMAIN-SUFFIX,itsacg.com
 DOMAIN-SUFFIX,itshidden.com
 DOMAIN-SUFFIX,iuhrdf.org
 DOMAIN-SUFFIX,ivacy.com
@@ -2183,6 +2185,7 @@ DOMAIN-SUFFIX,m.me
 DOMAIN-SUFFIX,mobatek.net
 DOMAIN-SUFFIX,mobile01.com
 DOMAIN-SUFFIX,mobileways.de
+DOMAIN-SUFFIX,mobilism.org
 DOMAIN-SUFFIX,modernchinastudies.org
 DOMAIN-SUFFIX,mod.io
 DOMAIN-SUFFIX,moeerolibrary.com
@@ -2326,6 +2329,7 @@ DOMAIN-SUFFIX,nfsc.press
 DOMAIN-SUFFIX,nftstorage.link
 DOMAIN-SUFFIX,nga.mil
 DOMAIN-SUFFIX,ng.mil
+DOMAIN-SUFFIX,nhentai.com
 DOMAIN-SUFFIX,nhentai.net
 DOMAIN-SUFFIX,nic.gov
 DOMAIN-SUFFIX,nicoseiga.jp
